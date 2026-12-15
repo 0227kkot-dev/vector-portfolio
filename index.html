@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kkot Studio — Vector line icons</title>
+<style>
+  :root { --ink:#1F2A24; --green:#2F5D46; --muted:#5C6B62; --line:#E1E7E2; --paper:#FFFDF9; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+         line-height:1.6; }
+  .wrap { max-width:1040px; margin:0 auto; padding:64px 28px 90px; }
+  .eyebrow { font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-weight:600; font-size:44px; line-height:1.1;
+       color:var(--green); margin:14px 0 10px; letter-spacing:-.01em; }
+  .lead { font-size:17px; color:#3E4A43; max-width:640px; }
+  h2 { font-family:Georgia,serif; font-size:26px; color:var(--green); margin:0 0 6px; }
+  section { border-top:1px solid var(--line); margin-top:46px; padding-top:34px; }
+  .meta { font-size:13px; color:var(--muted); margin:0 0 16px; }
+  .sheet { width:100%; display:block; border:1px solid var(--line); background:#FFFDF9; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:12px; margin-top:18px; }
+  .grid img { width:100%; border:1px solid var(--line); background:#fff; display:block; }
+  .grid a { font-size:12.5px; padding:9px 8px; border:1px solid var(--line); background:#fff;
+            text-decoration:none; text-align:center; }
+  .three { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:18px; }
+  .card { border:1px solid var(--line); padding:16px 18px; }
+  .card h3 { margin:0 0 6px; font-size:14px; color:var(--green); }
+  .card p { margin:0; font-size:13.5px; color:#3E4A43; }
+  footer { border-top:1px solid var(--line); margin-top:52px; padding-top:20px; font-size:13px; color:var(--muted); }
+  a { color:var(--green); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Kkot Studio · Vector work</div>
+  <h1>Line icon sets, drawn as clean vector</h1>
+  <p class="lead">Small, consistent icon systems for apps, dashboards and printables. Every icon is built on a
+    24 × 24 grid with a 1.75 px stroke and round joins, then exported as SVG and PDF. No generated imagery,
+    no traced stock, no third-party shapes.</p>
+
+  <div class="three">
+    <div class="card"><h3>Grid</h3><p>24 × 24 px, 2 px padding, strokes snapped to the pixel grid.</p></div>
+    <div class="card"><h3>Stroke</h3><p>1.75 px, round cap and join, single weight across the whole set.</p></div>
+    <div class="card"><h3>Files</h3><p>SVG per icon, PDF/EPS-ready, plus 512 px PNG previews.</p></div>
+  </div>
+
+  <section>
+    <h2>Finance — 12 icons</h2>
+    <p class="meta">Wallet, card, receipt, piggy bank, coins, growth chart, calendar, calculator, price tag,
+      shield, bank, recurring payment.</p>
+    <img class="sheet" src="img/sheet-finance.png" alt="Finance line icon set, 12 icons">
+    <div class="grid">
+      <img src="img/finance-wallet.png" alt="wallet icon">
+      <img src="img/finance-card.png" alt="card icon">
+      <img src="img/finance-receipt.png" alt="receipt icon">
+      <img src="img/finance-piggy.png" alt="piggy bank icon">
+      <img src="img/finance-coins.png" alt="coins icon">
+      <img src="img/finance-chart.png" alt="growth chart icon">
+      <img src="img/finance-calendar.png" alt="calendar icon">
+      <img src="img/finance-calculator.png" alt="calculator icon">
+      <img src="img/finance-tag.png" alt="price tag icon">
+      <img src="img/finance-shield.png" alt="shield icon">
+      <img src="img/finance-bank.png" alt="bank icon">
+      <img src="img/finance-repeat.png" alt="recurring payment icon">
+    </div>
+  </section>
+
+  <section>
+    <h2>Home &amp; Routine — 12 icons</h2>
+    <p class="meta">House, lamp, sofa, bed, plant, cup, fridge, washing machine, basket, key, wardrobe, clock.</p>
+    <img class="sheet" src="img/sheet-home.png" alt="Home and routine line icon set, 12 icons">
+    <div class="grid">
+      <img src="img/home-house.png" alt="house icon">
+      <img src="img/home-lamp.png" alt="lamp icon">
+      <img src="img/home-sofa.png" alt="sofa icon">
+      <img src="img/home-bed.png" alt="bed icon">
+      <img src="img/home-plant.png" alt="plant icon">
+      <img src="img/home-cup.png" alt="cup icon">
+      <img src="img/home-fridge.png" alt="fridge icon">
+      <img src="img/home-washer.png" alt="washing machine icon">
+      <img src="img/home-basket.png" alt="basket icon">
+      <img src="img/home-key.png" alt="key icon">
+      <img src="img/home-wardrobe.png" alt="wardrobe icon">
+      <img src="img/home-clock.png" alt="clock icon">
+    </div>
+  </section>
+
+  <section>
+    <h2>Source files</h2>
+    <p class="meta">Every icon above is in this repository as an SVG (24 × 24, viewBox 0 0 24 24,
+      stroke 1.75, round cap and join, currentColor). Click to open the raw file.</p>
+    <div class="grid">
+      <a href="svg/finance-wallet.svg">wallet</a>
+      <a href="svg/finance-card.svg">card</a>
+      <a href="svg/finance-receipt.svg">receipt</a>
+      <a href="svg/finance-piggy.svg">piggy bank</a>
+      <a href="svg/finance-coins.svg">coins</a>
+      <a href="svg/finance-chart.svg">chart</a>
+      <a href="svg/finance-calendar.svg">calendar</a>
+      <a href="svg/finance-calculator.svg">calculator</a>
+      <a href="svg/finance-tag.svg">price tag</a>
+      <a href="svg/finance-shield.svg">shield</a>
+      <a href="svg/finance-bank.svg">bank</a>
+      <a href="svg/finance-repeat.svg">recurring</a>
+      <a href="svg/home-house.svg">house</a>
+      <a href="svg/home-lamp.svg">lamp</a>
+      <a href="svg/home-sofa.svg">sofa</a>
+      <a href="svg/home-bed.svg">bed</a>
+      <a href="svg/home-plant.svg">plant</a>
+      <a href="svg/home-cup.svg">cup</a>
+      <a href="svg/home-fridge.svg">fridge</a>
+      <a href="svg/home-washer.svg">washer</a>
+      <a href="svg/home-basket.svg">basket</a>
+      <a href="svg/home-key.svg">key</a>
+      <a href="svg/home-wardrobe.svg">wardrobe</a>
+      <a href="svg/home-clock.svg">clock</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>How the files are made</h2>
+    <p class="meta">Each icon is written as SVG paths and checked on screen at 16, 24 and 48 px before export.
+      The same 24 px grid and stroke weight runs through both sets, so they mix without adjustment.
+      Titles and tags are written in English and Spanish.</p>
+  </section>
+
+  <footer>
+    Kkot Studio · paperkit615@gmail.com<br>
+    Vector line icons and printable templates for small shops and creators.
+  </footer>
+</div>
+</body>
+</html>
